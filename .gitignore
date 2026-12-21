@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+out/
+release/
+.vite/
+coverage/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+gemini-key.enc
+gemini-key.enc.tmp
+
+# Local chat history and SQLite sidecar files
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Python caches and logs
+__pycache__/
+*.py[cod]
+*.log
+
+# Editor and desktop files
+.vscode/
+.idea/
+.DS_Store
+*~
+*.swp
